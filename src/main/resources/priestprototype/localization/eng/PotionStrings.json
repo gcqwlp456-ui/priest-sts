@@ -1,0 +1,10 @@
+{
+  "priestprototype:HolyOil": {
+    "NAME": "Holy Oil",
+    "DESCRIPTIONS": ["Gain #b", " base temporary HP (modified by Dexterity and Blessing), then remove all your debuffs, including Poison, Bleeding, and other damage-over-time debuffs."]
+  },
+  "priestprototype:MirrorHeartPotion": {
+    "NAME": "Mirrorheart Potion",
+    "DESCRIPTIONS": ["Copy all your current transferable debuffs to each living enemy, then copy all current eligible buffs from each living enemy to you. NL Original powers remain. Matching buffs stack; special mechanics are excluded."]
+  }
+}

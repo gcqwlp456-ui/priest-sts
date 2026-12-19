@@ -1,0 +1,10 @@
+{
+  "${modID}:PriestCharacter": {
+    "NAMES": ["The Priest", "the Priest"],
+    "TEXT": [
+      "A keeper of borrowed grace. NL Builds and spends Temporary HP while reflecting enemy strengths.",
+      " NL You raise the chalice and answer the Heart with a borrowed hymn.",
+      "Walking through an unlit street, you encounter pale figures. The tallest offers a hand. NL ~\"Join~ ~us,~ ~priest,~ ~and~ ~trade~ ~faith~ ~for~ ~eternity.\"~"
+    ]
+  }
+}

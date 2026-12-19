@@ -1,0 +1,5 @@
+{
+  "${modID}:TempHpMessages": { "TEXT": ["Requires at least 3 Temporary HP."] },
+  "${modID}:MirrorMonsterName": { "TEXT": ["Mirror of %s"] },
+  "${modID}:CardPool044": { "TEXT": ["Choose a card. It costs 0 this turn.", "Choose a buff to double.", "Amount: %d → %d."] }
+}

@@ -1,0 +1,20 @@
+/target/
+/.m2/
+/.idea/
+/.vscode/
+*.iml
+*.log
+*.class
+dependency-reduced-pom.xml
+
+# Never commit game binaries, workshop dependencies, saves, or preferences.
+desktop-1.0.jar
+ModTheSpire.jar
+BaseMod.jar
+StSLib.jar
+/saves/
+/preferences/
+/releases/*.jar
+# Unmerged Work deliverables — keep locally only.
+/updates/
+/assets_work/

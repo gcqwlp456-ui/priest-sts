@@ -1,0 +1,10 @@
+{
+  "priestprototype:HolyOil": {
+    "NAME": "圣油",
+    "DESCRIPTIONS": ["获得 #b", " 点基础临时生命（受敏捷与祝福影响），然后移除你身上的所有减益，包括中毒、流血等持续伤害状态。"]
+  },
+  "priestprototype:MirrorHeartPotion": {
+    "NAME": "镜心药剂",
+    "DESCRIPTIONS": ["将你当前所有可传播的减益复制给每个存活敌人，再将每个存活敌人当前所有可复制的增益复制给你。 NL 原有状态保留。同类增益叠加，特殊机制除外。"]
+  }
+}

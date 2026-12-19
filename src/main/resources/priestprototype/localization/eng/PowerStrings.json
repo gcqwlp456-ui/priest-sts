@@ -1,0 +1,68 @@
+{
+  "${modID}:HeresyGospelPower": { "NAME": "Heretical Gospel", "DESCRIPTIONS": ["Whenever an enemy actually gains Strength, gain that much Temporary HP."] },
+  "${modID}:SharedPainPower": { "NAME": "Pain of One Source", "DESCRIPTIONS": ["When a mirror loses HP to normal attack damage, its living mother loses half that amount as unblocked HP loss."] },
+  "${modID}:PrayerStringPower":{"NAME":"Prayer String","DESCRIPTIONS":["Every third card grants "," Temporary HP."]},
+  "${modID}:BlessingPower":{"NAME":"Blessing","DESCRIPTIONS":["Adds 1 to each Temporary HP gain event."]},
+  "${modID}:MorningBellPower":{"NAME":"Morning Bell","DESCRIPTIONS":["Skills grant Temporary HP."]},
+  "${modID}:SanctuaryPower":{"NAME":"Sanctuary","DESCRIPTIONS":["At turn start, gain "," Temporary HP per living enemy."]},
+  "${modID}:ConfessionPower":{"NAME":"Confession","DESCRIPTIONS":["Temporary HP payments apply Vulnerable to all enemies."]},
+  "${modID}:ScripturePower":{"NAME":"Scripture","DESCRIPTIONS":["Draw when a positive Temporary HP payment occurs."]},
+  "${modID}:PendingOfferingPower":{"NAME":"Offering","DESCRIPTIONS":["Gain the stored Temporary HP next turn."]},
+  "${modID}:BloodKinPower":{"NAME":"Blood Kin","DESCRIPTIONS":["Creating a mirror grants "," Temporary HP. A mirror dying grants ","."]},
+  "${modID}:SilenceVowPower":{"NAME":"Vow of Silence","DESCRIPTIONS":["Your mirrors do not act."]},
+  "${modID}:CongregationPower":{"NAME":"Congregation","DESCRIPTIONS":["Create a mirror at turn start."]},
+  "${modID}:CounterPower":{"NAME":"Counter","DESCRIPTIONS":["Attackers receive Weak."]},
+  "${modID}:SharedMiseryPower":{"NAME":"Shared Misery","DESCRIPTIONS":["Enemy-applied debuffs spread to all enemies."]},
+  "${modID}:CleverTheftPower":{"NAME":"Clever Theft","DESCRIPTIONS":["Copy an enemy buff at turn start."]},
+  "${modID}:AsceticPower":{"NAME":"Ascetic","DESCRIPTIONS":["At turn start, gain "," Vulnerable and Frail, then gain "," Temporary HP."]},
+  "${modID}:ThornCrownPower":{"NAME":"Crown of Thorns","DESCRIPTIONS":["Actually gaining a debuff grants Temporary HP."]},
+  "${modID}:IncensePower":{"NAME":"Incense","DESCRIPTIONS":["Gain Strength at end of turn if you have Temporary HP."]},
+  "${modID}:DevotionPower":{"NAME":"Devotion","DESCRIPTIONS":["Gain Energy at turn start if you have at least 20 Temporary HP."]},
+  "${modID}:HolyAshPower":{"NAME":"Holy Ash","DESCRIPTIONS":["Whenever a card is Exhausted, gain "," Temporary HP."]},
+  "${modID}:ThousandWordsPower":{"NAME":"Thousand Words","DESCRIPTIONS":["Whenever you play the fifth card of a turn, gain 1 Energy and draw 1 card."]},
+  "${modID}:AdaptedRITUAL": {
+    "NAME": "Ritual",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain ",
+      " Strength."
+    ]
+  },
+  "${modID}:AdaptedPLATED_ARMOR": {
+    "NAME": "Plated Armor",
+    "DESCRIPTIONS": [
+      "At the end of your turn, gain ",
+      " temporary HP. Lose 1 stack when hit by a positive-damage normal attack, even if Block or temporary HP absorbs it."
+    ]
+  },
+  "${modID}:AdaptedCURL_UP": {
+    "NAME": "Curl Up",
+    "DESCRIPTIONS": [
+      "After the first positive-damage normal attack hits you, gain ",
+      " temporary HP and remove this power. Fully absorbed attacks also trigger it."
+    ]
+  },
+  "${modID}:AdaptedREGENERATE": {
+    "NAME": "Regeneration",
+    "DESCRIPTIONS": [
+      "At the end of your turn, heal ",
+      " HP. Stacks do not decrease automatically."
+    ]
+  },
+  "${modID}:AdaptedMETALLICIZE": {
+    "NAME": "Metallicize",
+    "DESCRIPTIONS": [
+      "At the end of your turn, gain ",
+      " temporary HP."
+    ]
+  }
+
+,"${modID}:EnemyFrail":{"NAME":"Frail","DESCRIPTIONS":["For "," turns, gain 25% less new Block (rounded down). Existing Block is unchanged. No reduction occurs without a Block gain."]},
+  "${modID}:PriestDexterity": {
+    "NAME": "Dexterity and Temporary HP",
+    "DESCRIPTIONS": [
+      " NL For positive base temporary HP gains through the Priest service, Dexterity modifies each gain by ",
+      ". Applies once to cards, powers and relics, alongside Blessing. Negative Dexterity reduces gains, to a minimum of 0."
+    ]
+  }
+
+}

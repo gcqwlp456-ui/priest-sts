@@ -1,0 +1,5 @@
+{
+  "${modID}:TempHpMessages": { "TEXT": ["至少需要 3 点临时生命。"] },
+  "${modID}:MirrorMonsterName": { "TEXT": ["%s的镜像"] },
+  "${modID}:CardPool044": { "TEXT": ["选择一张牌，使其本回合费用为0。", "选择一个要翻倍的增益。", "层数：%d → %d。"] }
+}

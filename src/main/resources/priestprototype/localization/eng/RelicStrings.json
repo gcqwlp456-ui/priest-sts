@@ -1,0 +1,12 @@
+{
+  "${modID}:SacramentalChalice": {
+    "NAME": "Sacramental Chalice",
+    "FLAVOR": "A small reserve for the hour of need.",
+    "DESCRIPTIONS": ["At the start of combat, gain 6 Temporary HP. At the start of each player turn, gain 2 Temporary HP."]
+  },
+  "${modID}:UniversalChalice": {
+    "NAME": "Chalice of All Beings",
+    "FLAVOR": "Every face is reflected in the cup.",
+    "DESCRIPTIONS": ["Replaces Sacramental Chalice. At the start of each player turn, gain 3 Temporary HP plus 1 for each living enemy. Mirrors deal 75% of their source attack damage."]
+  }
+}

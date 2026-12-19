@@ -1,0 +1,68 @@
+{
+  "${modID}:HeresyGospelPower": { "NAME": "异端福音", "DESCRIPTIONS": ["每当敌人实际获得力量时，获得等量临时生命。"] },
+  "${modID}:SharedPainPower": { "NAME": "同源之痛", "DESCRIPTIONS": ["分身受到普通攻击并实际损失生命时，其存活母体额外失去该数值一半且不可格挡的生命。"] },
+  "${modID}:PrayerStringPower":{"NAME":"祷告串","DESCRIPTIONS":["每打出3张牌，获得 "," 点临时生命。"]},
+  "${modID}:BlessingPower":{"NAME":"祝福","DESCRIPTIONS":["每次获得临时生命时，同一事件额外+1。"]},
+  "${modID}:MorningBellPower":{"NAME":"晨钟","DESCRIPTIONS":["打出技能牌时获得临时生命。"]},
+  "${modID}:SanctuaryPower":{"NAME":"圣域","DESCRIPTIONS":["回合开始时，每名存活敌人使你获得 "," 点临时生命。"]},
+  "${modID}:ConfessionPower":{"NAME":"告解","DESCRIPTIONS":["每次真实支付临时生命时对全敌施加易伤。"]},
+  "${modID}:ScripturePower":{"NAME":"圣典","DESCRIPTIONS":["每次真实支付临时生命时抽牌。"]},
+  "${modID}:PendingOfferingPower":{"NAME":"供奉","DESCRIPTIONS":["下回合开始时获得记录的临时生命。"]},
+  "${modID}:BloodKinPower":{"NAME":"血亲","DESCRIPTIONS":["创造分身时获得 "," 点临时生命；分身死亡时获得 "," 点。"]},
+  "${modID}:SilenceVowPower":{"NAME":"缄默之誓","DESCRIPTIONS":["你的分身不再行动。"]},
+  "${modID}:CongregationPower":{"NAME":"教团","DESCRIPTIONS":["回合开始时自动制造分身。"]},
+  "${modID}:CounterPower":{"NAME":"反制","DESCRIPTIONS":["敌人攻击你时对其施加虚弱。"]},
+  "${modID}:SharedMiseryPower":{"NAME":"同甘共苦","DESCRIPTIONS":["敌人施加的减益会复制给全体敌人。"]},
+  "${modID}:CleverTheftPower":{"NAME":"巧取","DESCRIPTIONS":["回合开始时复制一个敌人增益。"]},
+  "${modID}:AsceticPower":{"NAME":"苦行僧","DESCRIPTIONS":["回合开始时，获得 "," 层易伤和脆弱，并获得 "," 点临时生命。"]},
+  "${modID}:ThornCrownPower":{"NAME":"荆冠","DESCRIPTIONS":["实际获得减益时获得临时生命。"]},
+  "${modID}:IncensePower":{"NAME":"香火","DESCRIPTIONS":["回合结束时若有临时生命，获得力量。"]},
+  "${modID}:DevotionPower":{"NAME":"虔敬","DESCRIPTIONS":["回合开始时若临时生命至少20，获得能量。"]},
+  "${modID}:HolyAshPower":{"NAME":"圣灰","DESCRIPTIONS":["每当一张牌被消耗，获得 "," 点临时生命。"]},
+  "${modID}:ThousandWordsPower":{"NAME":"千言","DESCRIPTIONS":["每回合打出第5张牌时，获得1点能量并抽1张牌。"]},
+  "${modID}:AdaptedRITUAL": {
+    "NAME": "仪式",
+    "DESCRIPTIONS": [
+      "每回合开始时，获得 ",
+      " 点力量。"
+    ]
+  },
+  "${modID}:AdaptedPLATED_ARMOR": {
+    "NAME": "多层护甲",
+    "DESCRIPTIONS": [
+      "回合结束时，获得 ",
+      " 点临时生命。每受到一次正伤害的普通攻击，减少1层（被格挡或临时生命完全吸收也计入）。"
+    ]
+  },
+  "${modID}:AdaptedCURL_UP": {
+    "NAME": "蜷缩",
+    "DESCRIPTIONS": [
+      "第一次受到正伤害的普通攻击后，获得 ",
+      " 点临时生命，然后移除此状态。被格挡或临时生命完全吸收也触发。"
+    ]
+  },
+  "${modID}:AdaptedREGENERATE": {
+    "NAME": "再生",
+    "DESCRIPTIONS": [
+      "回合结束时，恢复 ",
+      " 点生命。层数不自然减少。"
+    ]
+  },
+  "${modID}:AdaptedMETALLICIZE": {
+    "NAME": "金属化",
+    "DESCRIPTIONS": [
+      "回合结束时，获得 ",
+      " 点临时生命。"
+    ]
+  }
+
+,"${modID}:EnemyFrail":{"NAME":"脆弱","DESCRIPTIONS":["接下来 "," 回合，新获得的格挡减少25%（向下取整）。不减少已有格挡；未获得格挡时不产生削减。"]},
+  "${modID}:PriestDexterity": {
+    "NAME": "敏捷·临时生命",
+    "DESCRIPTIONS": [
+      " NL 牧师经临时生命服务获得正数基础临时生命时，敏捷修正为 ",
+      "。卡牌、能力和遗物均生效，与祝福各计算一次；负敏捷会减少获得量，最低为0。"
+    ]
+  }
+
+}
